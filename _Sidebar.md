@@ -6,6 +6,7 @@
 * [Why rows and not answers](Why-rows-and-not-answers)
 * [The capability model](The-capability-model)
 * [The theme contract](The-theme-contract)
+* [Offline](Offline)
 
 *What it is made of*
 

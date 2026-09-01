@@ -24,6 +24,7 @@ went the way it did.
 | [Why rows and not answers](Why-rows-and-not-answers) | the decision the whole design rests on |
 | [The capability model](The-capability-model) | how "never looks broken" is implemented |
 | [The theme contract](The-theme-contract) | why a CSS class needs a compiler |
+| [Offline](Offline) | what survives without a network, and who owns that |
 | [What a station pays](What-a-station-pays) | measured, not estimated |
 | [How it is tested](How-it-is-tested) | nine crippled stations, and what they found |
 
